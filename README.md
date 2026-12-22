@@ -27,7 +27,7 @@ On an eight-person team, I designed the entire electrical subsystem and implemen
 | `tools/` | PowerShell scripts: build and upload, generate the sim file, and run the simulator automatically over many random starts |
 | `docs/` | Bench-test checklist and demo-day run logs |
 
-Navigation was developed in the browser simulator first, then tuned on the robot. An automated sim harness (`tools/otv.ps1`) runs dozens of randomized courses and checks that the robot never leaves the arena; the last full check passed 40/40. GitHub Actions compiles the simulator and robot targets on every push.
+Navigation was developed in the browser simulator first, then tuned on the robot. An automated sim harness (`tools/otv.ps1`) runs dozens of randomized courses and checks that the robot never leaves the arena; the last full check of this version passed 40/40. GitHub Actions compiles the simulator and robot targets on every push.
 
 ## How it was built
 
@@ -35,4 +35,4 @@ I designed the electronics, picked the parts, wired and tested the robot, and de
 
 Built with Arduino UNO R4 WiFi, C++, arduino-cli, GitHub Actions and [Claude Code](https://claude.com/claude-code).
 
-This is a public copy of our team's working repo, which stays private.
+This is a public copy of our team's working repo, which stays private, taken on November 18. The route past the obstacles was reworked after that: the final version checks each lane with the front ultrasonic sensor instead of following the wall. Across both Milestone 7 full runs, the robot scored 200 of 200 points.
