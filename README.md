@@ -35,4 +35,4 @@ I designed the electronics, picked the parts, wired and tested the robot, and de
 
 Built with Arduino UNO R4 WiFi, C++, arduino-cli, GitHub Actions and [Claude Code](https://claude.com/claude-code).
 
-This is a public copy of our team's working repo, which stays private, taken on November 18. The route past the obstacles was reworked after that: the final version checks each lane with the front ultrasonic sensor instead of following the wall. Across both Milestone 7 full runs, the robot scored 200 of 200 points.
+This is a public copy of our team's working repo, which stays private, taken on November 18. The route past the obstacles was reworked after that: the final version checks each lane with the front ultrasonic sensor instead of following the wall. It was the only robot in its section to finish the full course: a perfect 120 of 120 in 3 min 13 s. An earlier scored run got 80 of 120 after clipping the limbo.
